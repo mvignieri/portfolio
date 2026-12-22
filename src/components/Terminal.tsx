@@ -10,7 +10,6 @@ export type TerminalData = {
   projects: string[];
   email: string;
   linkedin: string;
-  cv: string;
 };
 
 type Line = { kind: "in" | "out" | "accent" | "link"; text: string; href?: string };
@@ -24,13 +23,11 @@ const T = {
       "experience   dove ho lavorato",
       "projects     progetti in evidenza",
       "contact      come raggiungermi",
-      "cv           scarica il CV",
       "clear        pulisci lo schermo",
     ],
     notFound: (c: string) => `comando non trovato: ${c}. Prova help.`,
-    hire: "Permesso concesso. Ti aspetto nella mia casella email:",
-    sudo: "Nice try. Ma per assumermi basta un'email.",
-    cvOpen: "Apro il CV…",
+    hire: "Permesso concesso. Parliamone via email:",
+    sudo: "Nice try. Niente root qui, ma un'email arriva sempre.",
     placeholder: "scrivi un comando",
   },
   en: {
@@ -41,13 +38,11 @@ const T = {
       "experience   where I've worked",
       "projects     selected projects",
       "contact      how to reach me",
-      "cv           download my CV",
       "clear        clear the screen",
     ],
     notFound: (c: string) => `command not found: ${c}. Try help.`,
-    hire: "Permission granted. My inbox is waiting:",
-    sudo: "Nice try. To hire me, an email is enough.",
-    cvOpen: "Opening the CV…",
+    hire: "Permission granted. Let's talk by email:",
+    sudo: "Nice try. No root here, but an email always gets through.",
     placeholder: "type a command",
   },
 };
@@ -93,10 +88,6 @@ export default function Terminal({ data }: { data: TerminalData }) {
       case "contact":
         say(data.email, "link", `mailto:${data.email}`);
         say("LinkedIn", "link", data.linkedin);
-        break;
-      case "cv":
-        say(t.cvOpen);
-        window.open(data.cv, "_blank", "noopener");
         break;
       case "clear":
         setLines([]);

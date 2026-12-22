@@ -77,8 +77,8 @@ export const projects: Project[] = [
     stack: ["Edge AI", "TensorRT", "OpenCV", "MQTT", "ClickHouse", "Grafana"],
   },
   {
-    id: "kraven",
-    title: { it: "Kraven, stylist AI conversazionale", en: "Kraven, a conversational AI stylist" },
+    id: "ai-stylist",
+    title: { it: "Stylist AI conversazionale", en: "Conversational AI stylist" },
     client: "Dentsu Creative",
     categories: ["ai", "product"],
     featured: true,

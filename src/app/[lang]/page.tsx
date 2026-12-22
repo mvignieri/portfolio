@@ -120,8 +120,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               <a className="btn btn--primary" href="#contact">
                 {t(ui.hero.ctaContact)} <span aria-hidden="true">→</span>
               </a>
-              <a className="btn btn--ghost" href={profile.cv.it} download>
-                {t(ui.hero.ctaCv)} <span aria-hidden="true">↓</span>
+              <a className="btn btn--ghost" href="#work">
+                {t(ui.hero.ctaWork)} <span aria-hidden="true">↓</span>
               </a>
             </div>
           </div>
@@ -178,7 +178,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 projects: projects.filter((p) => p.featured).map((p) => `${t(p.title)} — ${p.client}`),
                 email: profile.email,
                 linkedin: profile.linkedin,
-                cv: profile.cv.it,
               }}
             />
           </div>
@@ -267,19 +266,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 <a className="btn btn--ghost" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
                   {t(ui.contact.linkedin)} <span aria-hidden="true">↗</span>
                 </a>
-                <a className="btn btn--ghost" href={profile.cv.it} download>
-                  {t(ui.contact.cv)} <span aria-hidden="true">↓</span>
-                </a>
               </div>
             </div>
-            <dl className="facts">
-              {ui.contact.facts.map((f, i) => (
-                <div key={i} className="fact">
-                  <dt>{t(f.k)}</dt>
-                  <dd>{t(f.v)}</dd>
-                </div>
-              ))}
-            </dl>
           </div>
         </section>
       </main>

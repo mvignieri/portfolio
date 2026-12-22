@@ -18,15 +18,12 @@ npm run build && npm start
 | Testi delle sezioni, esperienze, competenze, brand | `src/content/site.ts` |
 | Progetti (titolo, descrizione, stack, categorie, in evidenza) | `src/content/projects.ts` |
 | Stili e colori (variabili in cima al file) | `src/app/globals.css` |
-| CV scaricabile | `public/cv/Mario_Vignieri_CV_IT.pdf` |
 
 Ogni testo è un oggetto `{ it, en }`: per tradurre basta modificare entrambe le chiavi.
 
-### Aggiungere la foto
-1. Copia la foto in `public/photo.jpg` (verticale, almeno 800×1000).
-2. In `src/content/profile.ts` imposta `photo: "/photo.jpg"`.
-
-La foto viene mostrata in bianco e nero e torna a colori al passaggio del mouse.
+### Foto
+La foto è in `public/photo.jpg` (formato 4:5, 960×1200). Per cambiarla basta sostituire il file;
+con `photo: null` in `src/content/profile.ts` il sito mostra il monogramma al suo posto.
 
 ## Effetti
 - **GlyphField** (`src/components/GlyphField.tsx`): sfondo canvas del titolo; i caratteri di codice diventano retino grafico vicino al cursore.

@@ -33,8 +33,8 @@ export default function Effects({ lang }: { lang: "it" | "en" }) {
       w.__mvHello = true;
       const msg =
         lang === "it"
-          ? "Stai guardando il sorgente? Mi piace. Scrivimi: vignieri.mario@gmail.com"
-          : "Reading the source? I like that. Write to me: vignieri.mario@gmail.com";
+          ? "Stai guardando il sorgente? Mi piace. Scrivimi: mariovignieridev@gmail.com"
+          : "Reading the source? I like that. Write to me: mariovignieridev@gmail.com";
       console.log(
         "%c<MV />%c\n" + msg,
         "font:700 28px monospace;color:#ff5a36",

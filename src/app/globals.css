@@ -1033,9 +1033,7 @@ ul, ol {
 }
 .contact__grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
   gap: 48px;
-  align-items: end;
 }
 .contact__email {
   display: flex;
@@ -1077,26 +1075,6 @@ ul, ol {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-}
-.facts {
-  margin: 0;
-  display: grid;
-  border-top: 1px solid var(--line);
-}
-.fact {
-  display: grid;
-  grid-template-columns: 120px 1fr;
-  gap: 16px;
-  padding: 14px 0;
-  border-bottom: 1px solid var(--line);
-  font-size: var(--step--1);
-}
-.fact dt {
-  font-family: var(--font-mono), monospace;
-  color: var(--faint);
-}
-.fact dd {
-  margin: 0;
 }
 
 /* ── Footer ──────────────────────────────────────────────── */

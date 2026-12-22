@@ -13,8 +13,8 @@ export const ui = {
       en: "Mario Vignieri — Tech Lead · Senior Full-Stack & AI Engineer",
     },
     description: {
-      it: "Tech Lead con oltre 15 anni di esperienza su piattaforme enterprise per banche, assicurazioni, telco, lusso e giochi regolamentati. Soluzioni AI su misura, dal modello alla produzione. Milano, remoto o ibrido.",
-      en: "Tech Lead with 15+ years building enterprise platforms for banking, insurance, telco, luxury and regulated gaming. Custom AI solutions, from model to production. Milan, remote or hybrid.",
+      it: "Tech Lead con oltre 15 anni di esperienza su piattaforme enterprise per banche, assicurazioni, telco, lusso e giochi regolamentati. Soluzioni AI su misura, dal modello alla produzione. Milano.",
+      en: "Tech Lead with 15+ years building enterprise platforms for banking, insurance, telco, luxury and regulated gaming. Custom AI solutions, from model to production. Milan, Italy.",
     },
   },
   nav: {
@@ -38,9 +38,9 @@ export const ui = {
       it: "Da oltre 15 anni progetto e rilascio piattaforme per banche, assicurazioni, telco, lusso e giochi regolamentati. Oggi unisco la guida tecnica dei team a soluzioni AI su misura, dal modello al rilascio.",
       en: "For more than 15 years I have designed and shipped platforms for banks, insurers, telcos, luxury brands and regulated gaming. Today I combine technical leadership with custom AI solutions, from the model to the release.",
     },
-    available: { it: "Disponibile · remoto o ibrido da Milano", en: "Available · remote or hybrid, Milan area" },
+    available: { it: "Milano, Italia", en: "Milan, Italy" },
     ctaContact: { it: "Parliamone", en: "Let's talk" },
-    ctaCv: { it: "Scarica il CV", en: "Download CV (Italian)" },
+    ctaWork: { it: "Guarda i progetti", en: "See the work" },
     scroll: { it: "scorri", en: "scroll" },
     hint: { it: "muovi il cursore: il codice diventa design", en: "move your cursor: code turns into design" },
   },
@@ -55,16 +55,16 @@ export const ui = {
     },
     body: [
       {
-        it: "Ho iniziato a Londra scrivendo strumenti audio in C++ per la produzione musicale. Da lì sono passato all'e-commerce, alle grandi piattaforme telco, bancarie e assicurative, fino a guidare un team di 8 sviluppatori full-stack su progetti paralleli per brand internazionali.",
-        en: "I started out in London, writing C++ audio tools for music production. From there I moved to e-commerce and to large telco, banking and insurance platforms, and went on to lead a team of 8 full-stack developers across parallel projects for international brands.",
+        it: "Ho iniziato sviluppando i portali di Fastweb e l'e-commerce de La Feltrinelli. Da lì sono passato alle grandi piattaforme telco, bancarie, assicurative e dei giochi regolamentati, fino a guidare un team di 8 sviluppatori full-stack su progetti paralleli per brand internazionali.",
+        en: "I started out building the Fastweb portals and the La Feltrinelli e-commerce. From there I moved to large telco, banking, insurance and regulated gaming platforms, and went on to lead a team of 8 full-stack developers across parallel projects for international brands.",
       },
       {
         it: "Mi occupo dell'architettura e del rapporto con i clienti, ma resto hands-on: faccio code review, scrivo le parti più delicate e sblocco il team quando serve. Sul fronte AI analizzo il problema di business, scelgo e adatto i modelli, dall'addestramento al fine-tuning, e porto il sistema in produzione, in cloud o sull'edge.",
         en: "I own architecture and the client relationship, but I stay hands-on: I review code, write the trickiest parts and unblock the team when needed. On the AI side I start from the business problem, choose and adapt the models, from training to fine-tuning, and take the system to production, in the cloud or on the edge.",
       },
       {
-        it: "Ogni giorno lavoro con coding agent come Claude Code e Codex, costruendo server MCP, subagent e workflow su misura. Vanno più veloci, ma la responsabilità di ogni scelta resta mia.",
-        en: "I work with coding agents like Claude Code and Codex every day, building MCP servers, subagents and custom workflows. They make things faster, but every decision is still mine to own.",
+        it: "Ogni giorno lavoro con i coding agent, costruendo server MCP, subagent e workflow su misura. Vanno più veloci, ma la responsabilità di ogni scelta resta mia.",
+        en: "I work with coding agents every day, building MCP servers, subagents and custom workflows. They make things faster, but every decision is still mine to own.",
       },
     ] as L[],
     stats: [
@@ -85,8 +85,8 @@ export const ui = {
       en: "From spotting brands on live TV to insurance quote engines.",
     },
     intro: {
-      it: "Una selezione di quello che ho progettato e sviluppato. I primi sei sono quelli che racconterei per primi a un colloquio.",
-      en: "A selection of what I've designed and built. The first six are the ones I'd talk about first in an interview.",
+      it: "Una selezione di quello che ho progettato e sviluppato, dall'AI in produzione alle piattaforme enterprise.",
+      en: "A selection of what I've designed and built, from production AI to enterprise platforms.",
     },
     sideProject: { it: "Progetto personale", en: "Side project" },
     count: { it: "progetti", en: "projects" },
@@ -95,8 +95,8 @@ export const ui = {
     kicker: { it: "Servizi", en: "Services" },
     title: { it: "Come posso aiutarti.", en: "How I can help." },
     intro: {
-      it: "Sono aperto sia a un ruolo in azienda, da Tech Lead o Senior Full-Stack orientato all'AI, sia a collaborazioni da freelance. Startup o grande azienda, conta il problema da risolvere.",
-      en: "I'm open both to a full-time role, as Tech Lead or AI-focused Senior Full-Stack engineer, and to freelance work. Startup or enterprise: what matters is the problem to solve.",
+      it: "Quattro ambiti in cui porto esperienza concreta, dalla prima scelta architetturale al sistema che gira in produzione.",
+      en: "Four areas where I bring hands-on experience, from the first architectural decision to the system running in production.",
     },
     items: [
       {
@@ -127,8 +127,8 @@ export const ui = {
         tag: "agents",
         title: { it: "Sviluppo con agenti AI", en: "AI-assisted engineering" },
         body: {
-          it: "Aiuto i team ad adottare coding agent come Claude Code e Codex: server MCP, subagent, skill, hook e regole di review, per andare più veloci senza abbassare la qualità.",
-          en: "I help teams adopt coding agents like Claude Code and Codex: MCP servers, subagents, skills, hooks and review rules, to move faster without lowering the bar.",
+          it: "Aiuto i team ad adottare i coding agent: server MCP, subagent, skill, hook e regole di review, per andare più veloci senza abbassare la qualità.",
+          en: "I help teams adopt coding agents: MCP servers, subagents, skills, hooks and review rules, to move faster without lowering the bar.",
         },
       },
     ] as { tag: string; title: L; body: L }[],
@@ -145,20 +145,13 @@ export const ui = {
     kicker: { it: "Contatti", en: "Contact" },
     title: { it: "Hai un progetto o un team da far crescere?", en: "Got a project, or a team to grow?" },
     body: {
-      it: "Scrivimi: rispondo a tutti, che si tratti di una posizione aperta, di una consulenza o di un'idea da valutare insieme.",
-      en: "Drop me a line: I answer everyone, whether it's an open role, a consulting gig or an idea to look at together.",
+      it: "Che si tratti di un progetto, di una collaborazione o di un'idea da valutare insieme, scrivimi: rispondo volentieri.",
+      en: "Whether it's a project, a collaboration or an idea to look at together, drop me a line: I'm happy to talk.",
     },
     email: { it: "Email", en: "Email" },
     copy: { it: "Copia", en: "Copy" },
     copied: { it: "Copiata", en: "Copied" },
     linkedin: { it: "LinkedIn", en: "LinkedIn" },
-    cv: { it: "CV in PDF", en: "CV (PDF, Italian)" },
-    facts: [
-      { k: { it: "Base", en: "Based in" }, v: { it: "Cusago, Milano", en: "Cusago, Milan (Italy)" } },
-      { k: { it: "Modalità", en: "Work mode" }, v: { it: "Remoto o ibrido · niente trasferimenti", en: "Remote or hybrid · not relocating" } },
-      { k: { it: "Formula", en: "Engagement" }, v: { it: "Assunzione o freelance", en: "Full-time or freelance" } },
-      { k: { it: "Lingue", en: "Languages" }, v: { it: "Italiano · Inglese (intermedio avanzato)", en: "Italian (native) · English (upper-intermediate)" } },
-    ] as { k: L; v: L }[],
   },
   footer: {
     built: {
@@ -233,17 +226,6 @@ export const experience: Experience[] = [
     },
     stack: ["PHP", "MySQL", "JavaScript", "BI"],
   },
-  {
-    period: "2010",
-    role: { it: "Developer", en: "Developer" },
-    company: "FXpansion",
-    place: "London",
-    body: {
-      it: "Strumenti ed effetti audio per la produzione musicale in C++. È lì che ho imparato che le prestazioni non sono un dettaglio.",
-      en: "Audio instruments and effects for music production in C++. That's where I learned performance is never a detail.",
-    },
-    stack: ["C++", "DSP"],
-  },
 ];
 
 export const skills: { group: L; items: string[] }[] = [
@@ -253,7 +235,7 @@ export const skills: { group: L; items: string[] }[] = [
   },
   {
     group: { it: "Sviluppo con agenti AI", en: "AI-assisted development" },
-    items: ["Claude Code", "MCP servers", "Subagents", "Skills", "Hooks", "Codex"],
+    items: ["Coding agents", "MCP servers", "Subagents", "Skills", "Hooks", "Custom workflows"],
   },
   {
     group: { it: "Frontend e mobile", en: "Frontend & mobile" },

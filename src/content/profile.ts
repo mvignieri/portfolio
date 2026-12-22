@@ -2,15 +2,14 @@ export const profile = {
   name: "Mario Vignieri",
   firstName: "Mario",
   lastName: "Vignieri",
-  email: "vignieri.mario@gmail.com",
+  email: "mariovignieridev@gmail.com",
   linkedin: "https://www.linkedin.com/in/mario-vignieri-9791b6ab/",
   location: "Cusago (MI)",
-  cv: { it: "/cv/Mario_Vignieri_CV_IT.pdf" },
   /**
    * Path under /public, e.g. "/photo.jpg". While null, the site shows a
    * generated monogram instead of the photo.
    */
-  photo: null as string | null,
+  photo: "/photo.jpg" as string | null,
   /** Public URL of the site, used for SEO and social previews. */
   siteUrl: resolveSiteUrl(),
   /**
