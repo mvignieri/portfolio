@@ -84,7 +84,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     url: `${profile.siteUrl}/${lang}`,
     sameAs: [profile.linkedin],
     address: { "@type": "PostalAddress", addressLocality: "Cusago", addressRegion: "MI", addressCountry: "IT" },
-    knowsAbout: ["Technical leadership", "Full-stack development", "LLM", "RAG", "Computer vision", "Edge AI", "Next.js", "Laravel", "C#/.NET"],
+    knowsAbout: ["Technical leadership", "Full-stack development", "LLM", "RAG", "Computer vision", "Edge AI", "Web accessibility (WCAG)", "Next.js", "Laravel", "C#/.NET"],
     knowsLanguage: ["it", "en"],
   };
 

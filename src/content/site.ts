@@ -55,16 +55,20 @@ export const ui = {
     },
     body: [
       {
-        it: "Ho iniziato sviluppando i portali di Fastweb e l'e-commerce de La Feltrinelli. Da lì sono passato alle grandi piattaforme telco, bancarie, assicurative e dei giochi regolamentati, fino a guidare un team di 8 sviluppatori full-stack su progetti paralleli per brand internazionali.",
-        en: "I started out building the Fastweb portals and the La Feltrinelli e-commerce. From there I moved to large telco, banking, insurance and regulated gaming platforms, and went on to lead a team of 8 full-stack developers across parallel projects for international brands.",
+        it: "Sono Mario, Tech Lead e Senior Full-Stack Developer. Scrivo codice da oltre 15 anni ed è ancora la parte del lavoro che mi appassiona di più: prendere un problema complicato e trasformarlo in qualcosa che funziona davvero, in produzione, ogni giorno.",
+        en: "I'm Mario, Tech Lead and Senior Full-Stack Developer. I've been writing code for more than 15 years and it's still the part of the job I love most: taking a complicated problem and turning it into something that really works, in production, every day.",
       },
       {
-        it: "Mi occupo dell'architettura e del rapporto con i clienti, ma resto hands-on: faccio code review, scrivo le parti più delicate e sblocco il team quando serve. Sul fronte AI analizzo il problema di business, scelgo e adatto i modelli, dall'addestramento al fine-tuning, e porto il sistema in produzione, in cloud o sull'edge.",
-        en: "I own architecture and the client relationship, but I stay hands-on: I review code, write the trickiest parts and unblock the team when needed. On the AI side I start from the business problem, choose and adapt the models, from training to fine-tuning, and take the system to production, in the cloud or on the edge.",
+        it: "L'ho fatto in contesti molto diversi: e-commerce e portali telco, sistemi per banche e assicurazioni, piattaforme regolamentate per le lotterie nazionali e, negli ultimi anni, soluzioni di intelligenza artificiale, dalla computer vision agli assistenti basati su LLM. Cambiano le tecnologie, ma il metodo resta lo stesso: capire bene il problema, scegliere l'architettura più semplice che lo risolve, costruirla con cura.",
+        en: "I've done it in very different settings: e-commerce and telco portals, systems for banks and insurers, regulated platforms for national lotteries and, in recent years, artificial intelligence solutions, from computer vision to LLM-based assistants. Technologies change, but the method stays the same: understand the problem well, choose the simplest architecture that solves it, build it with care.",
       },
       {
-        it: "Ogni giorno lavoro con i coding agent, costruendo server MCP, subagent e workflow su misura. Vanno più veloci, ma la responsabilità di ogni scelta resta mia.",
-        en: "I work with coding agents every day, building MCP servers, subagents and custom workflows. They make things faster, but every decision is still mine to own.",
+        it: "Negli anni sono passato a guidare team di sviluppo, senza mai allontanarmi dal codice. Penso che le decisioni tecniche migliori nascano lì vicino: per questo curo l'architettura, faccio code review, scrivo le parti più delicate e sblocco il team quando serve.",
+        en: "Over the years I moved on to leading development teams, without ever stepping away from the code. I believe the best technical decisions are made close to it: that's why I look after the architecture, review code, write the trickiest parts and unblock the team when needed.",
+      },
+      {
+        it: "Oggi lavoro ogni giorno con i coding agent, configurati su misura per ogni progetto. Per me sono uno strumento, non una scorciatoia: mi fanno risparmiare tempo sulle parti ripetitive, mentre progettazione, review e qualità restano il cuore del mio lavoro.",
+        en: "Today I work with coding agents every day, configured specifically for each project. To me they're a tool, not a shortcut: they save me time on the repetitive parts, while design, review and quality remain at the heart of my work.",
       },
     ] as L[],
     stats: [
@@ -119,8 +123,8 @@ export const ui = {
         tag: "build",
         title: { it: "Prodotti full-stack", en: "Full-stack products" },
         body: {
-          it: "Web app, PWA, app mobile e API: React, Next.js, Node.js, Laravel, .NET, Flutter. Con CI/CD, test e sicurezza (SSO, GDPR) pensati fin dall'inizio.",
-          en: "Web apps, PWAs, mobile apps and APIs: React, Next.js, Node.js, Laravel, .NET, Flutter. With CI/CD, testing and security (SSO, GDPR) designed in from day one.",
+          it: "Web app, PWA, app mobile e API: React, Next.js, Node.js, Laravel, .NET, Flutter. Con CI/CD, test e sicurezza (SSO, GDPR) pensati fin dall'inizio. Aiuto anche le aziende a rendere i propri siti accessibili, adeguandoli agli standard WCAG e allo European Accessibility Act.",
+          en: "Web apps, PWAs, mobile apps and APIs: React, Next.js, Node.js, Laravel, .NET, Flutter. With CI/CD, testing and security (SSO, GDPR) designed in from day one. I also help companies make their websites accessible, bringing them in line with WCAG and the European Accessibility Act.",
         },
       },
       {
@@ -255,7 +259,7 @@ export const skills: { group: L; items: string[] }[] = [
   },
   {
     group: { it: "Sicurezza e qualità", en: "Security & quality" },
-    items: ["OAuth2 / SSO", "JWT", "RBAC", "GDPR", "Jest", "Pest", "Load testing", "Sentry", "Grafana"],
+    items: ["OAuth2 / SSO", "JWT", "RBAC", "GDPR", "WCAG / EAA", "Jest", "Pest", "Load testing", "Sentry", "Grafana"],
   },
   {
     group: { it: "Leadership", en: "Leadership" },
