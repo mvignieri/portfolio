@@ -125,8 +125,8 @@ export const ui = {
         tag: "build",
         title: { it: "Prodotti full-stack", en: "Full-stack products" },
         body: {
-          it: "Web app, PWA, app mobile e API: React, Next.js, Node.js, Laravel, .NET, Flutter. Con CI/CD, test e sicurezza (SSO, GDPR) pensati fin dall'inizio. Aiuto anche le aziende a rendere i propri siti accessibili, adeguandoli agli standard WCAG e allo European Accessibility Act.",
-          en: "Web apps, PWAs, mobile apps and APIs: React, Next.js, Node.js, Laravel, .NET, Flutter. With CI/CD, testing and security (SSO, GDPR) designed in from day one. I also help companies make their websites accessible, bringing them in line with WCAG and the European Accessibility Act.",
+          it: "Web app, PWA, app mobile e API: React, Next.js, Node.js, Laravel, Java Spring, Flutter. Con CI/CD, test e sicurezza (SSO, GDPR) pensati fin dall'inizio. Aiuto anche le aziende a rendere i propri siti accessibili, adeguandoli agli standard WCAG e allo European Accessibility Act.",
+          en: "Web apps, PWAs, mobile apps and APIs: React, Next.js, Node.js, Laravel, Java Spring, Flutter. With CI/CD, testing and security (SSO, GDPR) designed in from day one. I also help companies make their websites accessible, bringing them in line with WCAG and the European Accessibility Act.",
         },
       },
       {
@@ -184,8 +184,8 @@ export const experience: Experience[] = [
     company: "Dentsu Creative",
     place: "Milano",
     body: {
-      it: "Ho guidato un team di 8 sviluppatori full-stack su progetti paralleli per Genertel, Banco BPM, Prénatal, BMW, Gucci, Damiani e KFC, con la responsabilità dell'architettura e un ruolo operativo su codice e code review. Qui ho avviato anche i progetti di computer vision ed edge AI.",
-      en: "Led a team of 8 full-stack developers on parallel projects for Genertel, Banco BPM, Prénatal, BMW, Gucci, Damiani and KFC, owning the architecture and staying hands-on with code and reviews. This is also where I started the computer vision and edge AI work.",
+      it: "Leadership tecnica di un team di 8 sviluppatori full-stack su progetti paralleli per Genertel, Banco BPM, Prénatal, BMW, Gucci, Damiani e KFC, con la responsabilità dell'architettura e un ruolo operativo su codice e code review. Qui ho avviato anche i progetti di computer vision ed edge AI.",
+      en: "Tech Lead of a team of 8 full-stack developers on parallel projects for Genertel, Banco BPM, Prénatal, BMW, Gucci, Damiani and KFC, owning the architecture and staying hands-on with code and reviews. This is also where I started the computer vision and edge AI work.",
     },
     stack: ["TypeScript", "Next.js", "Python", "FastAPI", "C#/.NET", "Laravel", "Flutter", "ClickHouse", "Kubernetes", "AWS"],
   },
