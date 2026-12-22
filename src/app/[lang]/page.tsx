@@ -92,7 +92,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
     <>
       <a href="#main" className="skip-link">{t(ui.nav.skip)}</a>
       <Effects lang={lang} />
-      <Nav lang={lang} links={navLinks} codeLabel={t(ui.nav.codeMode)} designLabel={t(ui.nav.designMode)} />
+      <Nav lang={lang} links={navLinks} modeLabel={t(ui.nav.modeLabel)} modeHint={t(ui.nav.modeHint)} menuLabel={t(ui.nav.menu)} navLabel={t(ui.nav.navLabel)} />
 
       <main id="main">
         {/* ── Hero ───────────────────────────────── */}
@@ -260,7 +260,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
                 <a href={`mailto:${profile.email}`} className="contact__big">
                   {profile.email}
                 </a>
-                <CopyEmail email={profile.email} copy={t(ui.contact.copy)} copied={t(ui.contact.copied)} />
+                <CopyEmail email={profile.email} copy={t(ui.contact.copy)} copied={t(ui.contact.copied)} status={t(ui.contact.copiedStatus)} />
               </div>
               <div className="contact__row">
                 <a className="btn btn--ghost" href={profile.linkedin} target="_blank" rel="noopener noreferrer">

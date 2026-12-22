@@ -23,8 +23,10 @@ export const ui = {
     services: { it: "Servizi", en: "Services" },
     experience: { it: "Esperienza", en: "Experience" },
     contact: { it: "Contatti", en: "Contact" },
-    codeMode: { it: "Mostra il codice della pagina", en: "Show the page's code" },
-    designMode: { it: "Torna al design", en: "Back to design" },
+    modeLabel: { it: "Modalità Code", en: "Code mode" },
+    modeHint: { it: "Mostra la struttura e il codice della pagina", en: "Show the page's structure and code" },
+    menu: { it: "Menu", en: "Menu" },
+    navLabel: { it: "Navigazione principale", en: "Main navigation" },
     skip: { it: "Vai al contenuto", en: "Skip to content" },
   },
   hero: {
@@ -155,6 +157,7 @@ export const ui = {
     email: { it: "Email", en: "Email" },
     copy: { it: "Copia", en: "Copy" },
     copied: { it: "Copiata", en: "Copied" },
+    copiedStatus: { it: "Email copiata negli appunti", en: "Email copied to the clipboard" },
     linkedin: { it: "LinkedIn", en: "LinkedIn" },
   },
   footer: {

@@ -12,7 +12,7 @@
   --line-2: #33383f;
   --text: #ece8e1;
   --muted: #9a9ea6;
-  --faint: #6c7079;
+  --faint: #858a93; /* ≥ 5:1 on every dark surface (WCAG 1.4.3) */
   --glyph: #4a4f58;
   --accent: #ff5a36;
   --accent-soft: rgba(255, 90, 54, 0.14);
@@ -745,6 +745,11 @@ ul, ol {
   font: inherit;
   caret-color: var(--mint);
 }
+/* the input itself has no outline: the whole terminal shows the focus ring */
+.terminal:has(input:focus-visible) {
+  outline: 2px solid var(--mint);
+  outline-offset: 3px;
+}
 .terminal__input input::placeholder {
   color: var(--faint);
 }
@@ -1227,7 +1232,9 @@ html.code-mode .btn--primary {
     opacity: 0;
     transform: translateY(-8px);
     pointer-events: none;
-    transition: opacity 0.3s, transform 0.3s var(--ease);
+    /* hidden for keyboard and screen readers too, once the fade-out ends */
+    visibility: hidden;
+    transition: opacity 0.3s, transform 0.3s var(--ease), visibility 0s linear 0.3s;
   }
   .nav__links a {
     padding: 12px 14px;
@@ -1239,6 +1246,8 @@ html.code-mode .btn--primary {
     opacity: 1;
     transform: none;
     pointer-events: auto;
+    visibility: visible;
+    transition-delay: 0s;
   }
   .nav__burger {
     display: inline-flex;
