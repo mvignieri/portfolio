@@ -162,8 +162,8 @@ export const ui = {
   },
   footer: {
     built: {
-      it: "Progettato e sviluppato da me, in Next.js. Il sorgente è il mio biglietto da visita.",
-      en: "Designed and built by me, in Next.js. The source is my business card.",
+      it: "",
+      en: "",
     },
   },
 };
